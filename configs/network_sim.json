@@ -1,0 +1,28 @@
+{
+  "experiments": [
+    {
+      "name": "network_sim_client_hits",
+      "client_n": 4,
+      "server_n": 2300,
+      "dim": 2,
+      "bitlen": 20,
+      "delta": 3,
+      "base_bits": 0,
+      "max_limb_enum": 16,
+      "hit_rate": 0.5,
+      "seed": 132,
+      "poly_modulus_degree": 8192,
+      "coeff_modulus_bits": [32, 30, 30, 30, 30, 36, 30],
+      "plain_modulus_bits": 22,
+      "power_basis": [1, 5, 8],
+      "power_max_depth": 2,
+      "result_granularity": "client_hits",
+      "response_slot_packing": true,
+      "response_multiply_compression": "disabled",
+      "network_bandwidth_mbps": [10000, 100, 10],
+      "network_rtt_ms": 0.02,
+      "repetitions": 1,
+      "serialize": true
+    }
+  ]
+}
